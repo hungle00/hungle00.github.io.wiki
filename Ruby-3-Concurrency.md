@@ -1,13 +1,3 @@
-# Ruby 3 Concurrency 
-  1. [4 concurrency models](#4-concurrency-models)
-  2. [Fibers and Threads](#fibers-and-threads) 
-  3. [Fiber scheduler](#fibers-over-threads)
-  4. [Example: Http request](#http-requests-sample)
-  5. [Example: Http server](#http-server-example)
-  6. [Concluding](##concluding)
-
-The content of this article is my last tech sharing with my team at https://pixta.vn/.
-  
 ## 4 concurrency models
 <img src="https://gist.github.com/user-attachments/assets/f67b1e4c-8ef3-45f5-8e05-af1e929ab69a" alt="Ruby 3 concurrency tools" width="720">  
 
